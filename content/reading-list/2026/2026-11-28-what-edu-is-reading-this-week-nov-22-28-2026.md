@@ -45,7 +45,7 @@ Nvidia's board put Jensen Huang back as CEO days after he resigned, and the stoc
 
 ## Cloud, Kubernetes and DevOps
 
-* [**Your phone is a Kubernetes node**](https://www.reddit.com/r/kubernetes/s/TXVuywNw9h) - The r/kubernetes post by Setheron (179 points, 26 comments) about running a phone as a node in a cluster.
+* [**Your phone is a Kubernetes node**](https://www.reddit.com/r/kubernetes/s/TXVuywNw9h) - The r/kubernetes post by Setheron (179 votes, 26 comments) about running a phone as a node in a cluster.
 
 * [**Testing Terraform with AWS Emulator**](https://notes.hatedabamboo.me/terraform-tests-with-aws-emulator/) - Plan is green and apply dies on an obscure error saying a resource cannot be changed. AWS Emulator serves real AWS API endpoints locally so the apply path can be exercised without an account, and the post walks through what that catches and what it still cannot.
 
@@ -139,5 +139,5 @@ Nvidia's board put Jensen Huang back as CEO days after he resigned, and the stoc
 
 ## Learning and Making
 
-* [**The Maker Mind Map**](https://makermindmap.io/) - An interactive map of practical making, from setting up a shop and choosing materials to tools, design, repair, documentation and maker culture, in 30 languages.
+* [**The Maker Mind Map**](https://makermindmap.io/) - An interactive map of practical making, from setting up a shop and choosing materials to tools, design, repair, documentation and maker culture, in about 30 languages.
 
