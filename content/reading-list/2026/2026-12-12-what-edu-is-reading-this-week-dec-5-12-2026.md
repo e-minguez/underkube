@@ -94,7 +94,7 @@ Most of this week went into the plumbing under everything else: a Rust rewrite t
 
 ## Development & Web
 
-* [**GitHub Sponsors took a $1,000 fee on a $1,000 donation**](https://hyperknot.com/blog/github-sponsors-fee-bug/) - OpenFreeMap's one-time sponsorships were never paid out: the receipts show the donation booked as GitHub's fee. GitHub confirmed and fixed it the day after the post, paying the full $5,482 and auditing past payments.
+* [**GitHub Sponsors took a $1,000 fee on a $1,000 donation**](https://hyperknot.com/blog/github-sponsors-fee-bug/) - OpenFreeMap's one-time sponsorships were never paid out: the receipts show the donation booked as GitHub's fee. GitHub confirmed the bug and fixed it after the post went round, paying the full $5,482 and auditing past payments.
 
 * [**Programming vehicles in games**](https://wassimulator.com/blog/programming-vehicles-in-games) - A long talk write-up on what it takes to make a car feel right: engine torque curves, a gearbox, the tire model with slip ratio and slip angle, the friction circle, and how all of it integrates onto the chassis.
 
@@ -108,7 +108,7 @@ Most of this week went into the plumbing under everything else: a Rust rewrite t
 
 * [**Ender-3 V3 SE: Marlin 2.1.x setup guide**](https://navaismo.github.io/Marlin_bugfix_2.1_E3V3SE/) - A step-by-step guide to building and flashing Marlin for the Creality Ender-3 V3 SE, with separate paths for printing from SD, through OctoPrint, or host-only, written for people who do not want to dig through configuration files.
 
-* [**Manual transmission pen**](https://www.roulton.com/products/manual-transmission-pen-stainlesssteel) - Roulton sells the first pen built around a manual transmission, in stainless steel, as something to fidget with: the pitch is stress relief, less anxiety and better focus
+* [**Manual transmission pen**](https://www.roulton.com/products/manual-transmission-pen-stainlesssteel) - Roulton sells the first pen built around a manual transmission, in stainless steel, as something to fidget with: the pitch is stress relief, less anxiety and better focus.
 
 ## Gaming, Retro & Emulation
 
