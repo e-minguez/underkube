@@ -84,7 +84,7 @@ Most of this week went into the plumbing under everything else: a Rust rewrite t
 
 * [**Topologifi: a live network map for OpenWrt**](https://github.com/d1-m4ss/topologifi) - Draws internet, router, ports and Wi-Fi bands down to every device with traffic moving along the lines, and flags the things worth a look: new devices, weak Wi-Fi below -70 dBm, and a gigabit device linked at 100 Mbit/s. ARM64 and x86_64 routers.
 
-* [**What is your personal infosec setup?**](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - A Lobsters thread, 85 comments deep, on what people actually do for their own security after a year of breaches: password managers, hardware keys, device separation, and one maintainer pointing out that compromised dev machines are the number one cause of supply chain attacks.
+* [**What is your personal infosec setup?**](https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup) - A Lobsters thread, 85 comments deep, asking what people actually do for their own security with more breaches coming. One camp just keeps things patched and accepts the risk, the other argues that attitude is how a compromised developer machine turns into a supply chain attack.
 
 ## SDR & Radio
 
