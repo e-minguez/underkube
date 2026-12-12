@@ -108,7 +108,7 @@ Most of this week went into the plumbing under everything else: a Rust rewrite t
 
 * [**Ender-3 V3 SE: Marlin 2.1.x setup guide**](https://navaismo.github.io/Marlin_bugfix_2.1_E3V3SE/) - A step-by-step guide to building and flashing Marlin for the Creality Ender-3 V3 SE, with separate paths for printing from SD, through OctoPrint, or host-only, written for people who do not want to dig through configuration files.
 
-* [**Manual transmission pen**](https://www.roulton.com/products/manual-transmission-pen-stainlesssteel) - Roulton sells the first pen built around a manual transmission, in stainless steel, as something to fidget with: the pitch is stress relief, less anxiety and better focus. The page was rate limiting me, so this one comes from the saved bookmark.
+* [**Manual transmission pen**](https://www.roulton.com/products/manual-transmission-pen-stainlesssteel) - Roulton sells the first pen built around a manual transmission, in stainless steel, as something to fidget with: the pitch is stress relief, less anxiety and better focus
 
 ## Gaming, Retro & Emulation
 
