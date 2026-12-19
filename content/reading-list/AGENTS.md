@@ -98,6 +98,41 @@ If there are multiple related links (e.g., an article and a discussion thread):
 
 Group related links (e.g., a GitHub repo and its companion article, an official announcement and its analysis, multiple databases for the same tool) on a single bullet using the `/` separator.
 
+### 4b. Bullet Spacing (no blank lines between bullets)
+
+Never put blank lines between bullets. Put one blank line after the heading, then all bullets on consecutive lines, then one blank line before the next heading.
+
+Correct:
+
+```
+## Section
+
+* [**Title**](https://example.com/) - Description.
+* [**Title**](https://example.com/) - Description.
+
+## Next section
+```
+
+Wrong:
+
+```
+## Section
+
+* [**Title**](https://example.com/) - Description.
+
+* [**Title**](https://example.com/) - Description.
+```
+
+Why: blank lines make Hugo wrap each item in its own `<p>`, and the theme then shows the `*` marker on a line of its own above the link.
+
+Before committing a post, run this from the repo root. It must print nothing:
+
+```bash
+grep -lPzr '(?m)^[*-] [^\n]*\n\n+[*-] ' content/reading-list/2026
+```
+
+Note: the shorter pattern `^[-] .\n\n+[*-] ` does NOT work. `.` matches exactly one character, so it only matches a three-character bullet and silently passes every real post.
+
 ### 5. Link Retrieval & Verification
 When processing links:
 - **No Hallucination:** If the content or title of a link cannot be successfully retrieved (e.g., due to tool failures, paywalls, or bot protection), **DO NOT** hallucinate or guess the title or description.
@@ -110,7 +145,15 @@ For very long posts, use `***` or `---` to separate major thematic groups if H2 
 
 ## Git Workflow
 
-After writing the post and placing the image, stage and commit both files:
+After writing the post and placing the image, stage and commit both files.
+
+Before committing, run the bullet-spacing check from section 4b from the repo root; it must print nothing. Fix the post (no blank lines between bullets) before you commit, never after.
+
+```bash
+grep -lPzr '(?m)^[*-] [^\n]*\n\n+[*-] ' content/reading-list/2026
+```
+
+Then:
 
 ```bash
 git add content/reading-list/YYYY/filename.md static/images/image-filename.png
