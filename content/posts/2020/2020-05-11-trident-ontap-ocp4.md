@@ -299,7 +299,6 @@ $ virsh define ontap.xml
 ```
 
 * Connect to the hypervisor somehow to see the VM console before running it. In my case, I've used the ability of virt-manager to connect to a remote hypervisor.
-
 * Power the VM on and be prepared to press Ctrl+C when it asks you to do so
 
 ![Wizard First step](/images/netapp/step1.png)

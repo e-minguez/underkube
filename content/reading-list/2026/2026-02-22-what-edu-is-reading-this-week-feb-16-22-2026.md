@@ -29,7 +29,6 @@ This week's reading list is heavily focused on Kubernetes observability, AI orch
   * [**Monitoring with kube-prometheus-stack**](https://fatihkoc.net/posts/monitoring-kube-prometheus-stack/?ref=hackernoon.com) - A practical tutorial on monitoring using the popular `kube-prometheus-stack`.
   * [**Production-Ready Terraform**](https://fatihkoc.net/posts/production-ready-terraform/) - Best practices and architectural patterns for writing production-ready Terraform code.
   * [**Stop Hunting Logs: OpenTelemetry**](https://hackernoon.com/stop-hunting-logs-how-opentelemetry-brings-metrics-logs-and-traces-together) - How OpenTelemetry successfully brings metrics, logs, and traces together into a single pane of glass. 
-
 * [**crust-gather**](https://github.com/crust-gather/crust-gather) - A kubectl debugging plugin to collect full or partial cluster state and serve it via an API server, acting like a Kubernetes "time machine".
 * [**Cluster API Provider for Incus**](https://github.com/lxc/cluster-api-provider-incus) - The official Kubernetes Cluster API (CAPI) provider for LXC/Incus, allowing you to manage Incus clusters declaratively.
 * [**K3s Distributed Multicloud Networking**](https://docs.k3s.io/networking/distributed-multicloud) - Official K3s documentation on setting up distributed multicloud networking.
