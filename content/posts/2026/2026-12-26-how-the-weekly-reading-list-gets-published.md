@@ -80,3 +80,12 @@ They arrive as three separate chat messages because I paste them from my phone a
 ## What stays human
 
 The agent does not merge, does not publish and does not post anywhere. It opens a PR, it waits, and it reports what it checked. Everything editorial still comes from me: what I bookmark is the entire input, the preview is the gate, and the merge is a decision I make by hand.
+
+Nothing in this setup is clever. It is a checklist, a preview build and two jobs that stop when they have nothing to do. What it buys me is that the reading list stays a habit instead of a Saturday morning chore: I read during the week, and the post is already sorted, described and rendered when I sit down with a coffee. The part that decides whether the post is worth reading is still the part I do by hand, choosing what to link in the first place.
+
+If you want to read the rules instead of my description of them, they are in the repo:
+
+- [The reading list archive](https://www.underkube.com/reading-list/): every weekly post for the last year.
+- [content/reading-list/AGENTS.md](https://github.com/e-minguez/underkube/blob/main/content/reading-list/AGENTS.md): the spec the agent follows, writing rules included.
+- [The site repository](https://github.com/e-minguez/underkube): the Hugo sources and the GitHub Actions workflow that builds the preview.
+- [My November 2025 post](/my-current-workflow-for-weekly-reading-posts/): the manual version of this same process, for comparison.
