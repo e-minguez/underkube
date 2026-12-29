@@ -1,6 +1,6 @@
 ---
 title: "How the weekly reading list gets published"
-date: 2026-12-26T10:45:00+01:00
+date: 2026-12-29T14:00:00+01:00
 draft: false
 slug: how-the-weekly-reading-list-gets-published
 aliases:
